@@ -147,6 +147,18 @@ const testimonials = [
 
 const faqs = [
   {
+    q: "Preciso comprar caixa fechada ou montar estoque?",
+    a: "Não. Os fornecedores enviam desde uma unidade, então você pode começar pequeno e testar o que vende. Caixa fechada é para quem já tem giro e quer preço melhor por volume.",
+  },
+  {
+    q: "Os fornecedores são de onde? Não é produto ruim da 25 de Março e do Saara?",
+    a: "A maior parte dos fornecedores fica nos grandes polos atacadistas de SP e RJ, como a região da 25 de Março e do Saara. É de lá que sai o preço que permite revender com margem. O que faz diferença é a seleção: nem todo fornecedor desses polos entra no grupo. Os produtos são originais; o preço baixo vem de compra em grande lote, não de peça ruim. E você não precisa confiar só na nossa palavra: como dá para pedir desde uma unidade, você recebe, confere a qualidade na mão e só depois decide investir mais.",
+  },
+  {
+    q: "Eu falo direto com o fornecedor?",
+    a: "Sim. Ao entrar no grupo, você recebe o contato dos fornecedores e pede direto com eles.",
+  },
+  {
     q: "Preciso de experiência com vendas para começar?",
     a: "Não precisa ter vendido nada na vida. A maioria das nossas revendedoras entrou do zero e faturou no primeiro mês. Você recebe roteiro de abordagem pronto, modelos de mensagens que convertem, e uma equipe de suporte que orienta cada passo.",
   },
@@ -240,6 +252,38 @@ function HeroSection() {
               <p className="text-xs text-pink-300 mt-1 leading-tight">{s.label}</p>
             </div>
           ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+// ─── O que os R$ 29,99 compram (texto do Muse, 17/12/2026) ─────────────────────
+
+function WhatYouGetSection() {
+  return (
+    <section className="py-12 md:py-14 bg-white border-b border-neutral-100">
+      <div className="max-w-3xl mx-auto px-4 sm:px-6">
+        <p className="text-primary text-xs font-bold uppercase tracking-widest text-center mb-3">O que você recebe</p>
+        <p className="text-neutral-800 text-base md:text-lg leading-relaxed text-center mb-8">
+          Por <strong>R$ 29,99, pagamento único e sem mensalidade</strong>, você entra para o grupo onde a gente posta as melhores
+          oportunidades dos fornecedores de maquiagem que acompanhamos todos os dias, com o contato direto de cada loja. São produtos
+          originais, com preço baixo porque os fornecedores compram em grande lote. Você pode começar pedindo desde uma unidade para
+          conhecer a qualidade antes de investir mais, sem precisar montar estoque. Quem já vende em volume também pode pedir caixas fechadas.
+        </p>
+        <div className="bg-primary-50 border border-primary-100 rounded-2xl p-5 md:p-6">
+          <div className="flex items-center gap-3 mb-3">
+            <div className="w-9 h-9 rounded-xl bg-primary text-white flex items-center justify-center shrink-0">
+              <TrendingUp className="w-5 h-5" />
+            </div>
+            <h3 className="font-playfair font-bold text-lg md:text-xl text-neutral-900">Radar de oportunidades, não só uma lista de contatos</h3>
+          </div>
+          <p className="text-neutral-700 text-sm leading-relaxed">
+            A gente acompanha os grupos das lojas fornecedoras e traz para o grupo das revendedoras o que vale a pena: promoção, produto
+            em alta demanda e preço que permite revender com margem, já com o contato direto da loja. Exemplo do tipo de oportunidade que
+            aparece: um fornecedor entra com promoção de um lip tint muito procurado, a gente identifica que é produto de alta demanda e
+            posta no grupo para as revendedoras pedirem direto com a loja.
+          </p>
         </div>
       </div>
     </section>
@@ -368,17 +412,17 @@ function SolutionSection() {
               Icon: Package,
               color: "bg-purple-100 text-purple-700",
               borderColor: "border-purple-200",
-              title: "Sem estoque, sem risco, sem prejuízo",
-              text: "Você não guarda nada em casa. O pedido vai direto do fornecedor para a sua cliente. Não tem produto parado, não tem capital preso. Você compra só o que já tem comprador.",
-              highlight: "Zero risco de ficar no prejuízo",
+              title: "Pedido desde uma unidade",
+              text: "Você não precisa comprar caixa fechada para começar. Dá para pedir desde uma unidade para testar o produto e vender sem estoque parado. Para quem já tem giro, os fornecedores também enviam caixas fechadas.",
+              highlight: "Comece pequeno e teste a qualidade",
             },
             {
               Icon: Award,
               color: "bg-pink-100 text-pink-700",
               borderColor: "border-pink-200",
-              title: "200+ produtos — marcas que as clientes já amam",
-              text: "Batom, base, sombra, gloss, máscara de cílios — catálogo completo com os mais vendidos do mercado. Inclui marcas tradicionais, premium e as das influenciadoras que viralizam no TikTok.",
-              highlight: "Acesso ao catálogo completo desde o dia 1",
+              title: "Produtos originais, preço de lote",
+              text: "Os produtos são originais. O preço é baixo porque os fornecedores compram em grande lote e giram rápido. Em época de alta demanda, como o Natal, lote bom acaba em poucos minutos, então quem está no grupo vê a oportunidade na hora em que ela aparece.",
+              highlight: "Preço baixo vem do lote, não de peça ruim",
             },
           ].map((b) => (
             <div key={b.title} className={`bg-white rounded-2xl p-6 border-2 ${b.borderColor} hover:shadow-lg transition-all duration-300 group`}>
@@ -436,21 +480,21 @@ function HowItWorksSection() {
           {[
             {
               step: "01",
-              title: "Garanta seu acesso agora",
-              text: "Clique no botão, conclua o pagamento de R$ 29,99 e receba acesso imediato ao catálogo completo, ao roteiro de vendas pronto e ao grupo VIP de suporte. Todo o material chega em menos de 2 minutos, sem burocracia.",
+              title: "Garanta seu acesso",
+              text: "Você garante o acesso por R$ 29,99, pagamento único, e entra no grupo das revendedoras.",
               badge: "👆 R$ 29,99 — acesso imediato",
             },
             {
               step: "02",
-              title: "Receba o catálogo e estratégia",
-              text: "Nossa equipe te indica os produtos que mais vendem na sua região e te entrega roteiro de abordagem pronto. Você já sabe exatamente o que mandar, pra quem mandar e o que falar.",
-              badge: "📲 Catálogo + script prontos",
+              title: "Escolha fornecedor e produto",
+              text: "No grupo, você escolhe o fornecedor e o produto. Pode começar com uma unidade ou pedir caixa fechada, conforme o seu momento.",
+              badge: "📦 Desde uma unidade",
             },
             {
               step: "03",
-              title: "Venda e receba seu lucro",
-              text: "Manda o catálogo no WhatsApp das amigas, posta no story, compartilha no grupo. A cliente pede, você confirma, repassa o produto — e o lucro fica com você. Assim toda semana.",
-              badge: "💸 Lucro líquido direto pra você",
+              title: "Peça direto e divulgue",
+              text: "Quando aparece uma oportunidade boa, a gente posta no grupo com o contato da loja. Você pede direto com o fornecedor, desde uma unidade ou em caixa fechada, e divulga para suas clientes pelo WhatsApp e redes sociais, usando o roteiro e o material de divulgação.",
+              badge: "📲 Contato direto da loja",
             },
           ].map((s) => (
             <div key={s.step} className="bg-neutral-800 border border-neutral-700 rounded-2xl p-6 text-center">
@@ -882,6 +926,7 @@ export default function HomePage() {
   return (
     <>
       <HeroSection />
+      <WhatYouGetSection />
       <PainToGainSection />
       <SolutionSection />
       <HowItWorksSection />
