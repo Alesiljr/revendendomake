@@ -54,7 +54,7 @@ const products = [
     margin: "45% de margem",
     profit: "Vende 10 = R$ 160 de lucro",
     hook: "Clientes que compram, pedem mais 3 na semana seguinte",
-    src: "https://images.pexels.com/photos/2101187/pexels-photo-2101187.jpeg?auto=compress&cs=tinysrgb&w=500&h=600&fit=crop",
+    src: "/images/produtos/batom.jpg",
   },
   {
     id: 2,
@@ -64,7 +64,7 @@ const products = [
     margin: "38% de margem",
     profit: "Vende 10 = R$ 130 de lucro",
     hook: "Pele perfeita que faz a cliente te ligar pedindo mais",
-    src: "https://images.pexels.com/photos/3373716/pexels-photo-3373716.jpeg?auto=compress&cs=tinysrgb&w=500&h=600&fit=crop",
+    src: "/images/produtos/base.jpg",
   },
   {
     id: 3,
@@ -74,7 +74,7 @@ const products = [
     margin: "42% de margem",
     profit: "Vende 5 = R$ 120 de lucro",
     hook: "Uma paleta viraliza. Sua cliente posta e vende por você",
-    src: "https://images.pexels.com/photos/2813462/pexels-photo-2813462.jpeg?auto=compress&cs=tinysrgb&w=500&h=600&fit=crop",
+    src: "/images/produtos/paleta.jpg",
   },
   {
     id: 4,
@@ -84,7 +84,7 @@ const products = [
     margin: "35% de margem",
     profit: "Vende 15 = R$ 150 de lucro",
     hook: "Cílios que impressionam — a cliente fecha na primeira vez que vê",
-    src: "https://images.pexels.com/photos/3762878/pexels-photo-3762878.jpeg?auto=compress&cs=tinysrgb&w=500&h=600&fit=crop",
+    src: "/images/produtos/mascara.jpg",
   },
   {
     id: 5,
@@ -94,7 +94,7 @@ const products = [
     margin: "50% de margem",
     profit: "Vende 10 = R$ 200 de lucro",
     hook: "Lábios que ninguém ignora — vende em 1 foto no story",
-    src: "https://images.pexels.com/photos/3785147/pexels-photo-3785147.jpeg?auto=compress&cs=tinysrgb&w=500&h=600&fit=crop",
+    src: "/images/produtos/gloss-brilho.jpg",
   },
   {
     id: 6,
@@ -104,7 +104,7 @@ const products = [
     margin: "48% de margem",
     profit: "Vende 10 = R$ 190 de lucro",
     hook: "Hidrata e deixa brilhoso — cliente faz pedido recorrente",
-    src: "https://images.pexels.com/photos/2065195/pexels-photo-2065195.jpeg?auto=compress&cs=tinysrgb&w=500&h=600&fit=crop",
+    src: "/images/produtos/gloss-hidratante.jpg",
   },
 ];
 
