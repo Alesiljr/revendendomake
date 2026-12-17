@@ -131,8 +131,8 @@ export function PurchasePopup() {
   if (!visible || !data) return null;
 
   return (
-    <div className="fixed bottom-4 left-4 z-50 animate-slide-up">
-      <div className="bg-white rounded-xl shadow-lg border border-neutral-100 p-3 flex items-center gap-3 max-w-[280px]">
+    <div className="fixed bottom-20 md:bottom-4 left-4 z-50 animate-slide-up w-[calc(100vw-2rem)] max-w-[280px]">
+      <div className="bg-white rounded-xl shadow-lg border border-neutral-100 p-3 flex items-center gap-3">
         <div className={`w-9 h-9 rounded-full flex items-center justify-center shrink-0 ${data.type === "join" ? "bg-primary-100" : "bg-green-100"}`}>
           {data.type === "join"
             ? <UserCheck className="w-4 h-4 text-primary" />

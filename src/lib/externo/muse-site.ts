@@ -11,6 +11,8 @@ export const BOTOES_DO_CHECKOUT = new Set([
   "cta-howitworks-comecar-agora",
   "cta-offer-garantir-minha-vaga",
   "cta-final-quero-ser-revendedora-agora",
+  "cta-hero-comecar-agora",
+  "cta-sticky-comecar-agora",
 ]);
 
 const PARTE = 1000;

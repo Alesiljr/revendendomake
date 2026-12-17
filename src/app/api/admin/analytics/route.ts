@@ -19,6 +19,8 @@ const CHECKOUT_BUTTONS = new Set([
   "cta-howitworks-comecar-agora",
   "cta-offer-garantir-minha-vaga",
   "cta-final-quero-ser-revendedora-agora",
+  "cta-hero-comecar-agora",
+  "cta-sticky-comecar-agora",
 ]);
 
 const HEAT_ROWS = 20;

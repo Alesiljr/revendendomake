@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { CheckCircle, Star, ChevronRight, AlertCircle, Shield, Zap, TrendingUp, Users, Award, DollarSign, Smartphone, Package } from "lucide-react";
 import { PurchasePopup } from "@/components/public/purchase-popup";
+import { StickyCta } from "@/components/public/sticky-cta";
 
 // ─── SEO Metadata ─────────────────────────────────────────────────────────────
 
@@ -178,12 +179,12 @@ function HeroSection() {
         </div>
 
         <h1 className="font-playfair font-bold text-2xl md:text-3xl lg:text-4xl leading-tight mb-6">
-          Como Mulheres Comuns Estão Faturando
+          Como Mulheres Comuns Estão Faturando{" "}
           <br className="hidden md:block" />
           <span className="text-yellow-300 underline decoration-wavy decoration-yellow-400/50">
             R$ 1.500 a R$ 3.000
           </span>{" "}
-          por Mês
+          por Mês{" "}
           <br className="hidden md:block" />
           com Maquiagem — Só pelo Celular
         </h1>
@@ -191,6 +192,21 @@ function HeroSection() {
         <p className="text-base md:text-lg text-pink-100 leading-relaxed mb-3 max-w-2xl mx-auto">
           <strong className="text-white">Sem experiência. Sem estoque. Por apenas R$ 29,99.</strong> Só um celular, os produtos certos, e um método que já provou funcionar para mais de 500 revendedoras em todo o Brasil.
         </p>
+
+        {/* Botão grande no topo (17/12/2026): a maioria não rola até a oferta. */}
+        <div className="mb-8">
+          <a
+            href="https://checkout.perfectpay.com.br/pay/PPU38CPONGJ"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-track="cta-hero-comecar-agora"
+            className="inline-flex w-full sm:w-auto items-center justify-center gap-2 bg-yellow-400 hover:bg-yellow-300 text-neutral-900 font-extrabold text-base md:text-xl px-6 py-4 md:px-12 md:py-5 rounded-xl shadow-2xl transition-all duration-200 hover:scale-105"
+          >
+            QUERO COMEÇAR POR R$ 29,99
+            <ChevronRight className="w-5 h-5" />
+          </a>
+          <p className="text-pink-200 text-xs mt-3">Pagamento único · Acesso imediato · Sem mensalidade</p>
+        </div>
 
         <p className="text-pink-200 text-sm leading-relaxed mb-8 max-w-xl mx-auto">
           Se você está cansada de ver o salário acabar antes do fim do mês e quer uma renda que realmente muda o jogo — o que você vai ler agora vai abrir um caminho que você não sabia que existia.
@@ -875,6 +891,7 @@ export default function HomePage() {
       <FAQSection />
       <FinalCTASection />
       <PurchasePopup />
+      <StickyCta href="https://checkout.perfectpay.com.br/pay/PPU38CPONGJ" />
     </>
   );
 }
