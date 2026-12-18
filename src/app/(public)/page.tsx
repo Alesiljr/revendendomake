@@ -151,8 +151,8 @@ const faqs = [
     a: "Não. Os fornecedores enviam desde uma unidade, então você pode começar pequeno e testar o que vende. Caixa fechada é para quem já tem giro e quer preço melhor por volume.",
   },
   {
-    q: "Os fornecedores são de onde? Não é produto ruim da 25 de Março e do Saara?",
-    a: "A maior parte dos fornecedores fica nos grandes polos atacadistas de SP e RJ, como a região da 25 de Março e do Saara. É de lá que sai o preço que permite revender com margem. O que faz diferença é a seleção: nem todo fornecedor desses polos entra no grupo. Os produtos são originais; o preço baixo vem de compra em grande lote, não de peça ruim. E você não precisa confiar só na nossa palavra: como dá para pedir desde uma unidade, você recebe, confere a qualidade na mão e só depois decide investir mais.",
+    q: "Os produtos são de qualidade?",
+    a: "Sim. O que faz diferença é a seleção: nem todo fornecedor entra no grupo. Os produtos são originais; o preço baixo vem de compra em grande lote, não de peça ruim. E você não precisa confiar só na nossa palavra: como dá para pedir desde uma unidade, você recebe, confere a qualidade na mão e só depois decide investir mais.",
   },
   {
     q: "Eu falo direto com o fornecedor?",
